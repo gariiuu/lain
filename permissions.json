@@ -1,0 +1,11 @@
+{
+  "assistant_agent": {
+    "can_access": ["contacts"]
+  },
+  "medical_agent": {
+    "can_access": ["health"]
+  },
+  "personal_agent": {
+    "can_access": ["contacts"]
+  }
+}

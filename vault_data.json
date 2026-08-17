@@ -1,0 +1,11 @@
+{
+  "contacts": [
+    {"name": "Ana Torres", "phone": "555-0101", "email": "ana@example.com"},
+    {"name": "Luis Medina", "phone": "555-0202", "email": "luis@example.com"}
+  ],
+  "health": {
+    "blood_type": "O+",
+    "allergies": ["penicillin"],
+    "current_medication": []
+  }
+}
